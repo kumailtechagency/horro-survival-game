@@ -1,0 +1,6 @@
+{
+  "name": "Verdant Reach",
+  "description": "3D dark-green horror forest survival game with 4x4 Rover physics, Timber River Bridge, Elevated Tower-House, hunting rifle, binoculars, and Day 2+ anomalies.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

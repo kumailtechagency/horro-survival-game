@@ -1,0 +1,79 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Barlow Condensed", sans-serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: var(--font-sans);
+  background-color: #0b110d;
+  color: #eef2ec;
+  overscroll-behavior: none;
+  -webkit-touch-callout: none;
+}
+
+@keyframes rotate-phone-landscape {
+  0%, 18% {
+    transform: rotate(0deg);
+  }
+  48%, 74% {
+    transform: rotate(-90deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}
+
+.animate-rotate-phone {
+  animation: rotate-phone-landscape 2.6s ease-in-out infinite;
+}
+
+.hud-num {
+  font-variant-numeric: tabular-nums;
+  paint-order: stroke fill;
+  -webkit-text-stroke: 2px rgba(7, 12, 9, 0.72);
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.7);
+}
+
+.hud-shadow {
+  text-shadow: 0 1px 4px rgba(0, 0, 0, 0.85);
+}
+
+/* Custom subtle range slider for Field Laptop controls */
+input[type="range"].field-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 6px;
+  border-radius: 3px;
+  background: #233027;
+  outline: none;
+}
+
+input[type="range"].field-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
+  background: #e5a93c;
+  border: 2px solid #121a14;
+  cursor: pointer;
+}
+
+input[type="range"].field-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
+  background: #e5a93c;
+  border: 2px solid #121a14;
+  cursor: pointer;
+}
